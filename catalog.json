@@ -58,6 +58,19 @@
       "repository": "https://github.com/GSA-TTS/usdc-arc-mcp-demo",
       "tags": ["analytics", "web-traffic", "digital-services"],
       "status": "active"
+    },
+    {
+      "id": "financeratecalc-hmda-fha",
+      "name": "FinanceRateCalc HMDA and Federal Rule Tables MCP Server",
+      "agency": "Consumer Financial Protection Bureau",
+      "dataset": "Home Mortgage Disclosure Act (HMDA) 2025 public record; dated rule tables transcribed from IRS, SSA, CMS, FHFA and HUD publications",
+      "description": "Independent, third-party server (not operated by any agency). FHA denial statistics computed from the public HMDA record, dated federal rule tables with source and sha256, a fixed-rule check of sentences that quote these figures, and a verifiable receipt per figure.",
+      "repository": "https://github.com/financeratecalc/financeratecalc.github.io",
+      "remote_url": "https://frc-mcp.ziyetis.workers.dev",
+      "health_endpoint": "https://frc-mcp.ziyetis.workers.dev/health",
+      "license": "CC-BY-4.0",
+      "tags": ["hmda", "mortgage", "tax-limits", "social-security", "medicare", "verification"],
+      "status": "active"
     }
   ]
 }
