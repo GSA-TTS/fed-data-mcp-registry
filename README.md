@@ -20,6 +20,7 @@ MCP servers act as a bridge between AI systems and datasets accessible via an AP
 | NIH Reporter | National Institutes of Health | https://github.com/GSA-TTS/nih-reporter-mcp-server/tree/main | http://nih-reporter-mcp-server-turbulent-impala-zh.app.cloud.gov/mcp | ![status](https://img.shields.io/website?url=http%3A%2F%2Fnih-reporter-mcp-server-turbulent-impala-zh.app.cloud.gov%2Fhealth) |
 | U.S. Census Data | U.S. Census Bureau | https://github.com/uscensusbureau/us-census-bureau-data-api-mcp |  | — |
 | USA Spending Data | U.S. Department of the Treasury | https://github.com/GSA-TTS/usa-spending-mcp-server-DEMO/tree/main | https://usa-spending-mcp-server-brash-armadillo-hw.app.cloud.gov/mcp | ![status](https://img.shields.io/website?url=https%3A%2F%2Fusa-spending-mcp-server-brash-armadillo-hw.app.cloud.gov%2Fhealth) |
+| USPTO Utility Patent Grants (1976+) | U.S. Patent and Trademark Office | https://www.npmjs.com/package/iptorch-mcp | https://iptorch.com/mcp/open | ![status](https://img.shields.io/website?url=https%3A%2F%2Fiptorch.com%2Ffree-patent-search-connector) |
 <!-- END GENERATED TABLE -->
 
 
