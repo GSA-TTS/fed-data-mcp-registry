@@ -86,7 +86,7 @@
       "name": "USPTO Mechanical Patent Prior-Art MCP Server (IPtorch)",
       "agency": "U.S. Patent and Trademark Office",
       "dataset": "USPTO Utility Patent Grants (1976+)",
-      "description": "Independent, third-party read-only MCP server (not operated by USPTO) for mechanical patent prior-art search across 7.2M+ US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2). Exposes search_patents and get_patent_text with no account or API key.",
+      "description": "Independent, third-party read-only MCP server (not operated by USPTO) for mechanical patent prior-art search across 6.2M+ US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2). Exposes search_patents and get_patent_text with no account or API key.",
       "repository": "https://www.npmjs.com/package/iptorch-mcp",
       "remote_url": "https://iptorch.com/mcp/open",
       "health_endpoint": "https://iptorch.com/free-patent-search-connector",
