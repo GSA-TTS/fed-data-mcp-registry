@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-01-08",
+  "updated": "2026-12-27",
   "servers": [
     {
       "id": "us-census-demographics",
@@ -10,7 +10,11 @@
       "description": "Provides programmatic access to U.S. Census demographic data including population, income, and housing statistics",
       "repository": "https://github.com/uscensusbureau/us-census-bureau-data-api-mcp",
       "license": "CC0-1.0",
-      "tags": ["demographics", "census", "population"],
+      "tags": [
+        "demographics",
+        "census",
+        "population"
+      ],
       "status": "active"
     },
     {
@@ -22,7 +26,11 @@
       "repository": "https://github.com/GSA-TTS/usa-spending-mcp-server-DEMO/tree/main",
       "remote_url": "https://usa-spending-mcp-server-brash-armadillo-hw.app.cloud.gov/mcp",
       "health_endpoint": "https://usa-spending-mcp-server-brash-armadillo-hw.app.cloud.gov/health",
-      "tags": ["spending", "contracts", "grants"],
+      "tags": [
+        "spending",
+        "contracts",
+        "grants"
+      ],
       "status": "active"
     },
     {
@@ -34,7 +42,12 @@
       "repository": "https://github.com/GSA-TTS/nih-reporter-mcp-server/tree/main",
       "remote_url": "http://nih-reporter-mcp-server-turbulent-impala-zh.app.cloud.gov/mcp",
       "health_endpoint": "http://nih-reporter-mcp-server-turbulent-impala-zh.app.cloud.gov/health",
-      "tags": ["health", "research", "grants", "nih"],
+      "tags": [
+        "health",
+        "research",
+        "grants",
+        "nih"
+      ],
       "status": "active"
     },
     {
@@ -46,7 +59,12 @@
       "repository": "https://github.com/GSA-TTS/cdc-places-mcp-server",
       "remote_url": "http://cdc-places-mcp-server-friendly-kangaroo-rk.app.cloud.gov/mcp",
       "health_endpoint": "http://cdc-places-mcp-server-friendly-kangaroo-rk.app.cloud.gov/health",
-      "tags": ["health", "chronic-disease", "cdc", "public-health"],
+      "tags": [
+        "health",
+        "chronic-disease",
+        "cdc",
+        "public-health"
+      ],
       "status": "active"
     },
     {
@@ -56,7 +74,29 @@
       "dataset": "USA Analytics",
       "description": "Provides access to analytics data from analytics.usa.gov tracking federal government website traffic",
       "repository": "https://github.com/GSA-TTS/usdc-arc-mcp-demo",
-      "tags": ["analytics", "web-traffic", "digital-services"],
+      "tags": [
+        "analytics",
+        "web-traffic",
+        "digital-services"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "uspto-mechanical-patents-iptorch",
+      "name": "USPTO Mechanical Patent Prior-Art MCP Server (IPtorch)",
+      "agency": "U.S. Patent and Trademark Office",
+      "dataset": "USPTO Utility Patent Grants (1976+)",
+      "description": "Independent, third-party read-only MCP server (not operated by USPTO) for mechanical patent prior-art search across 6.2M+ US utility grants (1976+) and European EP publications (Dec 1978+, A1/A2/B1/B2). Exposes search_patents and get_patent_text with no account or API key.",
+      "repository": "https://www.npmjs.com/package/iptorch-mcp",
+      "remote_url": "https://iptorch.com/mcp/open",
+      "health_endpoint": "https://iptorch.com/free-patent-search-connector",
+      "tags": [
+        "patents",
+        "uspto",
+        "prior-art",
+        "intellectual-property",
+        "mechanical"
+      ],
       "status": "active"
     }
   ]
